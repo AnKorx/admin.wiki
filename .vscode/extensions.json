@@ -1,5 +1,6 @@
 {
     "recommendations": [
-        "bierner.markdown-footnotes"
+        "bierner.markdown-footnotes",
+        "bierner.markdown-preview-github-styles"
     ]
 }
